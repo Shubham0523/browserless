@@ -1,5 +1,26 @@
 # Changelog
 
+## [2.68.0](https://github.com/browserless/browserless/compare/v2.67.0...v2.68.0) (2026-12-24)
+
+
+### Features
+
+* let extensions choose the address function pages connect through ([#5783](https://github.com/browserless/browserless/issues/5783)) ([a09c09b](https://github.com/browserless/browserless/commit/a09c09b4f7ba03f5916d11c2a8ac0f9a76b1844e))
+
+
+### Bug Fixes
+
+* make the built-in debugger opt-in ([#5779](https://github.com/browserless/browserless/issues/5779)) ([dd5a082](https://github.com/browserless/browserless/commit/dd5a082257d5ae667d22d9ef0724019b9aedffea))
+* suggest BrowserQL alternatives in waitForEvent timeouts ([#5789](https://github.com/browserless/browserless/issues/5789)) ([2a37e26](https://github.com/browserless/browserless/commit/2a37e2678c1fe3cbdbbaa7afda9d44f874a4958d))
+* warn when no authentication token is configured ([#5780](https://github.com/browserless/browserless/issues/5780)) ([9b09d91](https://github.com/browserless/browserless/commit/9b09d91b54250fe4c36d527744683a7b71880adf))
+
+
+### Build System & Runtime
+
+* bump systeminformation from 6.0.4 to 6.0.5 in the minor-and-patch group ([#5786](https://github.com/browserless/browserless/issues/5786)) ([47dc277](https://github.com/browserless/browserless/commit/47dc277e423aaf066bb03c4756dd592b8e29c45b))
+* bump the minor-and-patch group with 2 updates ([#5796](https://github.com/browserless/browserless/issues/5796)) ([648167d](https://github.com/browserless/browserless/commit/648167dd32bde6412dfb23c9472d33233d7e524b))
+* bump the minor-and-patch group with 3 updates ([#5781](https://github.com/browserless/browserless/issues/5781)) ([f55d5ad](https://github.com/browserless/browserless/commit/f55d5ad050925a12dc3550fe1d3c2259d46fd8d4))
+
 ## [2.67.0](https://github.com/browserless/browserless/compare/v2.66.1...v2.67.0) (2026-12-21)
 
 
